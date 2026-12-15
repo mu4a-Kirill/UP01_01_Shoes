@@ -9,3 +9,5 @@ packages/
 *.csproj.user
 *.cache
 .vscode/
+~$*
+docs/МиниОтчет_Модуль2_Shoes.docx
