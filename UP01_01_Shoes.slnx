@@ -1,3 +1,5 @@
 <Solution>
   <Project Path="UP01_01_Shoes/UP01_01_Shoes.csproj" Id="78669ec3-8bfb-4f56-a1ff-80d94add7975" />
+  <Project Path="WSUniversalLib/WSUniversalLib.csproj" Id="b2b48991-775f-4f1b-9cb5-2733942f12b3" />
+  <Project Path="WpfAppMonitorService/WpfAppMonitorService.vcxproj" Id="d5a83bf2-37b5-43c6-a6c0-fa87e6cb9c2d" />
 </Solution>

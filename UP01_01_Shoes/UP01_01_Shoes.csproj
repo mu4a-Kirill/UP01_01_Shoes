@@ -244,5 +244,11 @@
     <Resource Include="images\icon.ico" />
     <Resource Include="images\icon.png" />
   </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\WSUniversalLib\WSUniversalLib.csproj">
+      <Project>{b2b48991-775f-4f1b-9cb5-2733942f12b3}</Project>
+      <Name>WSUniversalLib</Name>
+    </ProjectReference>
+  </ItemGroup>
   <Import Project="$(MSBuildToolsPath)\Microsoft.CSharp.targets" />
 </Project>
