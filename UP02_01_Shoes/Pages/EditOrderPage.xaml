@@ -1,0 +1,38 @@
+<Page x:Class="UP02_01_Shoes.Pages.EditOrderPage"
+      xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+      xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+      Title="Редактирование заказа">
+    <ScrollViewer VerticalScrollBarVisibility="Auto">
+        <StackPanel MaxWidth="760" HorizontalAlignment="Left">
+            <TextBlock Text="ID заказа"/>
+            <TextBox x:Name="OrderIdTextBox" IsReadOnly="True"/>
+
+            <TextBlock Text="Состав заказа *"/>
+            <TextBlock Text="Формат: артикул, количество, артикул, количество" TextWrapping="Wrap"/>
+            <TextBox x:Name="OrderItemsTextBox" MinHeight="80" TextWrapping="Wrap" AcceptsReturn="True"/>
+
+            <TextBlock Text="Клиент *"/>
+            <ComboBox x:Name="UserComboBox" DisplayMemberPath="FullName" SelectedValuePath="UserID"/>
+
+            <TextBlock Text="Статус *"/>
+            <ComboBox x:Name="StatusComboBox" DisplayMemberPath="StatusName" SelectedValuePath="OrderStatusID"/>
+
+            <TextBlock Text="Пункт выдачи *"/>
+            <ComboBox x:Name="PickupPointComboBox" DisplayMemberPath="Address" SelectedValuePath="PickupPointID"/>
+
+            <TextBlock Text="Код получения *"/>
+            <TextBox x:Name="ReceiptCodeTextBox" MaxLength="50"/>
+
+            <TextBlock Text="Дата заказа *"/>
+            <DatePicker x:Name="OrderDatePicker"/>
+
+            <TextBlock Text="Дата доставки *"/>
+            <DatePicker x:Name="DeliveryDatePicker"/>
+
+            <WrapPanel>
+                <Button Content="Сохранить" Click="SaveButton_Click"/>
+                <Button Content="Назад" Click="BackButton_Click"/>
+            </WrapPanel>
+        </StackPanel>
+    </ScrollViewer>
+</Page>
